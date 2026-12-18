@@ -1,6 +1,6 @@
 # Backlog Audit
 
-A working list of visual, usability, accessibility, and missing-feature issues for the ONEBYZEROBIZ landing page.
+A working list of visual, usability, accessibility, and missing-feature issues for the Inficode Solutions landing page.
 
 ## Visual Bugs
 
@@ -33,10 +33,10 @@ A working list of visual, usability, accessibility, and missing-feature issues f
 4. **CTA contact block overflows and is clipped on mobile.**
    - `.cta-content h2 { font-size: 60px; }` (`style.css:518-522`) has no responsive override (only `h1` is reduced at `style.css:816-838`), and `body { overflow-x: hidden; }` (`style.css:19`) hides the overflow instead of wrapping it.
    - ![CTA email overflow on mobile](backlog_audit_attachments/bug-05-cta-email-overflow-mobile.png)
-   - A smaller `font-size` alone will not fit `hellofromsoftware@gmail.com`. Add `overflow-wrap: anywhere` / `word-break: break-word`, and do not simply remove the global `overflow-x: hidden` (it may be masking other overflow).
+   - A smaller `font-size` alone will not fit `mailtous@inficodesolutions.com`. Add `overflow-wrap: anywhere` / `word-break: break-word`, and do not simply remove the global `overflow-x: hidden` (it may be masking other overflow).
 
 5. **Hero "Our Services" link collides with the brand.**
-   - `index.html:163-166` reuses `.nav-link` (`color: white !important`, no CTA styling), so it scrolls up under the transparent navbar and prints on top of `ONEBYZEROBIZ`.
+   - `index.html:163-166` reuses `.nav-link` (`color: white !important`, no CTA styling), so it scrolls up under the transparent navbar and prints on top of `Inficode Solutions`.
    - ![hero link overlapping brand](backlog_audit_attachments/bug-03-hero-link-overlap.png)
    - Reusing `.nav-link` is the wrong primitive; give the link a dedicated class. The real issue is a fixed, transparent navbar over centered hero content (`style.css:121-126`), so `z-index` is not the fix.
 
@@ -49,11 +49,11 @@ A working list of visual, usability, accessibility, and missing-feature issues f
    - `.feature-card { height: 500px }` (`style.css:378`), `.feature-card1 { height: 300px }` (`style.css:860`), `.feature-card2 { height: 350px }` (`style.css:894`), `.feature-card10 { height: 350px }` (`style.css:1156`). Long copy (e.g. the AI Automation card) can overflow at narrow widths.
    - The heights are accurate, but `feature-card1`/`feature-card2` are **unused** in the live HTML, and the cards have no `overflow: hidden`, so content *spills* rather than clips. `min-height: auto` alone will not equalize rows: use `height: 100%` on cards inside stretched Bootstrap columns (`h-100`), scope the fix to `feature-card` and `feature-card10`, and note that the 500px height creates large gaps for short cards.
 
-8. **Dead or incorrect image references.**
-   - `.cta-section3` points at `close-up-smiley-people-work 1.png` (`style.css:1129`), which is not in the repo.
-   - `.parallax-section` hotlinks an Unsplash image (`style.css:287`), so it breaks offline.
-   - `id="solutions"` (`index.html:450`) is never linked from navigation (orphan anchor).
-   - Point the background at an existing asset (or restore the commented `smiley-couple-shopping-online-laptop 1.png`) and self-host the parallax image. Both the missing asset and the Unsplash hotlink are referenced only by commented-out/dead code today, so there is no live breakage yet. Link or remove the orphan `#solutions`.
+8. **Parallax background hotlinks an external Unsplash image.**
+   - `.parallax-section` hotlinks an Unsplash image (`style.css:287`), so it depends on a third-party host and breaks offline.
+   - The missing `close-up-smiley-people-work 1.png` reference in `.cta-section3` and the dead Unsplash product-card URL have been fixed (`.cta-section3` now uses the local `pexels-tiger-lily-7109063.jpg`).
+   - The remaining reference is used only by commented-out/dead code today, so there is no live breakage, but self-host the parallax image before restoring that section.
+   - Orphan `#solutions` anchor is tracked under Usability #6.
 
 ## Usability Bugs
 
@@ -86,7 +86,7 @@ A working list of visual, usability, accessibility, and missing-feature issues f
 
 7. **Contact details are not actionable.**
    - No `mailto:` or `tel:` links exist. Update the CTA (`index.html:787-789`) and the footer (`index.html:2005-2011`).
-   - Wrap the values in `<a href="mailto:hellofromsoftware@gmail.com">` and `<a href="tel:+919674051222">` (no spaces) — but first fix the invalid `<p><h2>` nesting at `:788-790`.
+   - Wrap the values in `<a href="mailto:mailtous@inficodesolutions.com">` and `<a href="tel:+919674051222">` (no spaces) — but first fix the invalid `<p><h2>` nesting at `:788-790`.
 
 8. **Service-card copy reads as unfinished fragments.**
    - "03 Web & Mobile Apps" (`index.html:347-353`) is a topic list, and "05 System Integration / ERP / CRM" (`index.html:403-407`) is three disconnected sentences.
@@ -114,8 +114,8 @@ A working list of visual, usability, accessibility, and missing-feature issues f
    - `.dark-section` is currently latent (all active About Us text has inline colors), but note that `--dark` is teal (`#05c5c5`), so uncommenting `background: var(--dark)` would produce white-on-teal at ~2.1:1 — set a real dark background (`#1e2e47`) instead. Lighten the footer gray to ~`#a1a1a6`+ and darken the teal (≈`#007a7a` for 4.5:1) or reserve it for large text.
 
 4. **Images lack useful alt text and dimensions.**
-   - The full-width image at `index.html:1945` has no `alt`; all eight value icons use `alt="icon"` (e.g. `:1591, 1617, 1643, 1669, 1703, 1728, 1754, 1780`). No `width`/`height`/`loading` attributes exist.
-   - Use `alt=""` for the decorative check icons. Give the hero image a descriptive `alt` (or `alt=""` if decorative) plus intrinsic `width`/`height` and `loading="lazy"`/`decoding="async"`. The 48px inline icon sizes mitigate CLS; the hero image has none.
+   - The full-width image at `index.html:1945` now has a descriptive `alt`; all eight value icons still use `alt="icon"` (e.g. `:1591, 1617, 1643, 1669, 1703, 1728, 1754, 1780`). No `width`/`height`/`loading` attributes exist.
+   - Use `alt=""` for the decorative check icons. Add intrinsic `width`/`height` and `loading="lazy"`/`decoding="async"` to the hero image. The 48px inline icon sizes mitigate CLS; the hero image has none.
 
 5. **Missing landmarks and ARIA on the nav.**
    - No `<main>` or `<header>` landmarks. The hamburger button (`index.html:45-47`) has no `aria-label`, `aria-controls`, or `aria-expanded`.
@@ -140,9 +140,10 @@ A working list of visual, usability, accessibility, and missing-feature issues f
    - Each step is a single sentence (`index.html:1307-1313, 1371-1374, 1436-1441, 1503-1507`), the `col-lg-4` columns are literally empty (`:1267-1269, 1327, 1392, 1459`), and heading levels skip (`h2` → `h1` step number → `h6` → `h3` → `h4`).
    - The `h1` step numbers (`01`–`04`) are decorative (styled to 128px at `style.css:922-926`), so they should not be headings. Demote them to `<span>`/`<p class="step-num">`, make "Step N" a `<p>`, keep one `<h3>` per step, remove the empty `col-lg-4`, move `<hr>` out of `<h4>`, and fix the unbalanced `</div>` at `:1255`.
 
-4. **Use stock photos and organize images for better modularity.**
-   - `close-up-smiley-people-work 1.png` is absent; `style.css:1129` references it in `.cta-section3`. `style.css:287` hotlinks an Unsplash image in `.parallax-section`. Filenames contain spaces and duplicate suffixes (`close-up-smiling-employee 2.jpg`, `big-question-mark-blackboard 1 (1).png`), and unused files remain (`busy-woman-doing-many-things-same-time 1.png`, `pexels-tiger-lily-7109063.jpg`, `big-question-mark-blackboard 1.png`).
-   - The missing asset and Unsplash hotlink are referenced only by commented-out/dead code (`.cta-section3`, the old hero), so there is no live breakage — but they will break as soon as that code is restored. Unused files are confirmed by grep. When renaming, update escaped CSS selectors (precedent: `close-up-executive-making-phone-call\ 1.png` at `style.css:482`), and confirm there is no plan to restore commented-only assets before deleting them.
+4. **Organize image assets and naming conventions.**
+   - The missing `close-up-smiley-people-work 1.png` reference and dead Unsplash product-card URL are fixed; `.cta-section3` now uses `pexels-tiger-lily-7109063.jpg`. The remaining external Unsplash hotlink in `.parallax-section` is tracked in Visual #8.
+   - Filenames contain spaces and duplicate suffixes (`close-up-smiling-employee 2.jpg`, `big-question-mark-blackboard 1 (1).png`), and unused files remain (`busy-woman-doing-many-things-same-time 1.png`, `big-question-mark-blackboard 1.png`).
+   - Unused files are confirmed by grep. When renaming, update escaped CSS selectors (precedent: `close-up-executive-making-phone-call\ 1.png` at `style.css:482`), and confirm there is no plan to restore commented-only assets before deleting them.
 
 5. **Use a VoIP number for the public phone.**
    - Avoid a personal number to reduce spam and privacy risk.
@@ -160,5 +161,5 @@ A working list of visual, usability, accessibility, and missing-feature issues f
    - For a static site, "single source of truth" means choosing the footer as canonical and having the CTA link to it via an in-page anchor (not a template variable).
 
 8. **Repository lacks a proper README.**
-   - There is no `README` anywhere in the repo (root contains `index.html`, `style.css`, `script.js`, `Backlog_Audit.md`, image assets, and `.github/workflows`; no `README.md`).
+   - There is no `README` anywhere in the repo (root contains `index.html`, `style.css`, `script.js`, image assets, and `.github/workflows`; no `README.md`).
    - Add a README covering what the project is, how to preview it locally (e.g. a static file server), the project structure, asset/naming conventions, and how it is deployed. This also makes onboarding and handoff much easier.
