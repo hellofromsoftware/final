@@ -65,3 +65,15 @@ For later updates, regenerate `dist/` with the command above and use **Create ne
 > Direct Upload projects cannot be switched to Cloudflare's Git integration later. To enable automatic deploys on push, create a new Pages project connected to this GitHub repository once the repository owner grants the Cloudflare Pages GitHub App access to the repo, then move the custom domains to the new project.
 
 Reference: [Cloudflare Pages Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/)
+
+## Modern-style mockup
+
+A self-contained design mockup  lives in `homepage-mockup/` (not part of the Inficode site build/deploy).
+
+```sh
+cd homepage-mockup && python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>. See [`homepage-mockup/README.md`](homepage-mockup/README.md) for design notes.
+
+`inficode-redesign.html` is a single-file, Modern-styled version of the Inficode Solutions homepage (inline CSS, no JavaScript or CSS framework). Open it directly in a browser, or serve the repo root and visit <http://localhost:8000/inficode-redesign.html>.
