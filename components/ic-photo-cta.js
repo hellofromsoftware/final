@@ -2,7 +2,7 @@
 class IcPhotoCta extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
-<section class="section photo-cta" style="padding-top: 104px;">
+<section class="photo-cta">
   <div class="container">
     <div class="photo-card">
       <div class="photo-card-content">
