@@ -52,13 +52,13 @@ class IcHero extends HTMLElement {
               <svg viewBox="0 0 420 96" preserveAspectRatio="none">
                 <defs>
                   <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#2ED3C6" stop-opacity=".35"/>
-                    <stop offset="1" stop-color="#2ED3C6" stop-opacity="0"/>
+                    <stop offset="0" style="stop-color: var(--green-action)" stop-opacity=".35"/>
+                    <stop offset="1" style="stop-color: var(--green-action)" stop-opacity="0"/>
                   </linearGradient>
                 </defs>
                 <path d="M0 78 C40 70 60 74 90 58 C120 42 140 56 175 46 C210 36 230 48 265 32 C300 16 330 30 360 20 C385 12 405 16 420 10 L420 96 L0 96 Z" fill="url(#area)"/>
-                <path d="M0 78 C40 70 60 74 90 58 C120 42 140 56 175 46 C210 36 230 48 265 32 C300 16 330 30 360 20 C385 12 405 16 420 10" fill="none" stroke="#2ED3C6" stroke-width="2.5" stroke-linecap="round"/>
-                <circle cx="360" cy="20" r="4" fill="#2ED3C6"/>
+                <path d="M0 78 C40 70 60 74 90 58 C120 42 140 56 175 46 C210 36 230 48 265 32 C300 16 330 30 360 20 C385 12 405 16 420 10" fill="none" style="stroke: var(--green-action)" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="360" cy="20" r="4" style="fill: var(--green-action)"/>
               </svg>
             </div>
 

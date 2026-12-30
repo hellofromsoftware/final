@@ -7,7 +7,7 @@ Static landing page for **Inficode Solutions** (`inficodesolutions.com`). The pa
 | Path | Purpose |
 | --- | --- |
 | `inficode-landing.html` | The landing page shell, inline styles, and component script tags |
-| `palette.css` | Ocean Depth color palette tokens — edit these to retheme the site |
+| `palette.css` | Material Teal color palette tokens — all site colors live here; edit these to retheme the site |
 | `components/*.js` | One custom element file per section (`ic-header`, `ic-hero`, `ic-who-we-are`, `ic-services`, `ic-solutions`, `ic-contact-band`, `ic-industries`, `ic-why-choose-us`, `ic-photo-cta`, `ic-process`, `ic-values-band`, `ic-core-values`, `ic-about`, `ic-footer`) |
 | `team-banner.webp` | Photo used in the "Transform Your Ideas Into Digital Solutions" banner |
 | `team-collaboration.webp` | Team photo used in the About section |
