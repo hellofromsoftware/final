@@ -16,7 +16,7 @@ class IcFooter extends HTMLElement {
 
       <div class="footer-links">
         <div>
-          <h4>Company</h4>
+          <h3>Company</h3>
           <a href="#services">Services</a>
           <a href="#solutions">Solutions</a>
           <a href="#industries">Industries</a>
@@ -25,14 +25,14 @@ class IcFooter extends HTMLElement {
         </div>
 
         <div>
-          <h4>Contact</h4>
+          <h3>Contact</h3>
           <a href="mailto:mailtous@inficodesolutions.com">mailtous@inficodesolutions.com</a>
           <a href="tel:+919674051222">+91 96740 51222</a>
           <a href="#connect">Start a project</a>
         </div>
 
         <div>
-          <h4>Support</h4>
+          <h3>Support</h3>
           <a href="#connect">Get in touch</a>
           <a href="#process">How we work</a>
           <a href="#about">Mission &amp; vision</a>

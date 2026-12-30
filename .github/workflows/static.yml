@@ -37,8 +37,8 @@ jobs:
         run: |
           mkdir -p _site
           cp inficode-landing.html _site/index.html
-          cp "happy-successful-business-colleagues-meeting-outside 1.png" _site/
-          cp "team-collaboration.jpg" _site/
+          cp "team-banner.webp" _site/
+          cp "team-collaboration.webp" _site/
           cp -r components _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

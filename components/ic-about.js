@@ -5,13 +5,14 @@ class IcAbout extends HTMLElement {
 <section class="section about" id="about">
   <div class="container about-grid">
     <div class="about-photo">
-      <img src="team-collaboration.jpg" alt="Inficode Solutions team collaborating around a table">
+      <img src="team-collaboration.webp" width="1200" height="801"
+        alt="Inficode Solutions team collaborating around a table">
       <span class="about-badge"><span class="dot"></span> Your technology partner</span>
     </div>
 
     <div>
       <div class="about-block">
-        <span class="eyebrow" style="background: rgba(14,124,134,.12); color: var(--green);">About us</span>
+        <span class="eyebrow eyebrow-green">About us</span>
         <h2 style="margin-top: 18px; font-size: clamp(30px, 3.4vw, 40px);">Turning ideas into reality.</h2>
         <p>At Inficode Solutions, we understand the impact of cutting-edge software in enhancing your business
           operations. Our dedicated team of software experts is committed to delivering exceptional results,

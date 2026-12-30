@@ -11,28 +11,28 @@ class IcProcess extends HTMLElement {
 
     <div class="steps-grid">
       <article class="step-card">
-        <span class="step-num">01</span>
+        <span class="step-num" aria-hidden="true">01</span>
         <h3>Discover</h3>
         <span class="step-tag">Step 1</span>
         <p>We immerse ourselves in your business, users, and goals to define what success looks like.</p>
       </article>
 
       <article class="step-card">
-        <span class="step-num">02</span>
+        <span class="step-num" aria-hidden="true">02</span>
         <h3>Design</h3>
         <span class="step-tag">Step 2</span>
         <p>Rapid prototyping and design sprints turn ideas into clickable, testable experiences.</p>
       </article>
 
       <article class="step-card">
-        <span class="step-num">03</span>
+        <span class="step-num" aria-hidden="true">03</span>
         <h3>Build</h3>
         <span class="step-tag">Step 3</span>
         <p>Cross-functional pods ship production-grade code in weekly iterations you can see.</p>
       </article>
 
       <article class="step-card">
-        <span class="step-num">04</span>
+        <span class="step-num" aria-hidden="true">04</span>
         <h3>Scale</h3>
         <span class="step-tag">Step 4</span>
         <p>Ongoing optimization, monitoring, and growth engineering after launch.</p>

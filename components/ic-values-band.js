@@ -4,6 +4,7 @@ class IcValuesBand extends HTMLElement {
     this.innerHTML = `
 <section class="values-band">
   <div class="container">
+    <h2 class="sr-only">Our values</h2>
     <div class="values-lines">
       <span>Innovative Technology</span>
       <span>Reliable Solutions</span>

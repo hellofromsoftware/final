@@ -8,8 +8,8 @@ Static landing page for **Inficode Solutions** (`inficodesolutions.com`). The pa
 | --- | --- |
 | `inficode-landing.html` | The landing page shell, inline styles, and component script tags |
 | `components/*.js` | One custom element file per section (`ic-header`, `ic-hero`, `ic-who-we-are`, `ic-services`, `ic-solutions`, `ic-contact-band`, `ic-industries`, `ic-why-choose-us`, `ic-photo-cta`, `ic-process`, `ic-values-band`, `ic-core-values`, `ic-about`, `ic-footer`) |
-| `happy-successful-business-colleagues-meeting-outside 1.png` | Photo used in the "Transform Your Ideas Into Digital Solutions" banner |
-| `team-collaboration.jpg` | Team photo used in the About section |
+| `team-banner.webp` | Photo used in the "Transform Your Ideas Into Digital Solutions" banner |
+| `team-collaboration.webp` | Team photo used in the About section |
 | `.github/workflows/static.yml` | GitHub Pages deployment workflow |
 | `.gitignore` | Ignores local deployment artifacts |
 
