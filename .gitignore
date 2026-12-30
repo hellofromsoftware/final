@@ -1,3 +1,4 @@
-# Local build/deployment artifacts (Cloudflare Pages Direct Upload)
+# Local build/deployment artifacts
 /dist/
+/_site/
 /inficodesolutions-dist.zip
