@@ -4,12 +4,6 @@ class IcAbout extends HTMLElement {
     this.innerHTML = `
 <section class="section about" id="about">
   <div class="container about-grid">
-    <div class="about-photo">
-      <img src="team-collaboration.webp" width="1200" height="801"
-        alt="Inficode Solutions team collaborating around a table">
-      <span class="about-badge"><span class="dot"></span> Your technology partner</span>
-    </div>
-
     <div>
       <div class="about-block">
         <span class="eyebrow eyebrow-green">About us</span>
@@ -34,6 +28,12 @@ class IcAbout extends HTMLElement {
         <p>To become a global leader in software solutions, transforming how people live, work, and interact
           with technology. We envision a future where our products touch millions of lives across the globe.</p>
       </div>
+    </div>
+
+    <div class="about-photo">
+      <img src="team-collaboration.webp" width="1200" height="801"
+        alt="Inficode Solutions team collaborating around a table">
+      <span class="about-badge"><span class="dot"></span> Your technology partner</span>
     </div>
   </div>
 </section>

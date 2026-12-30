@@ -9,7 +9,6 @@ class IcPhotoCta extends HTMLElement {
         <span class="eyebrow eyebrow-mint">Your vision, our craft</span>
         <h2 style="margin-top: 18px;">Transform Your Ideas Into Digital Solutions</h2>
         <p>From the first workshop to launch and beyond, we build products that are made to last.</p>
-        <a class="pill pill-mint pill-lg" style="margin-top: 26px;" href="#connect">Start a project</a>
       </div>
     </div>
   </div>

@@ -11,7 +11,8 @@ class IcContactBand extends HTMLElement {
         our team is ready to bring your ideas to life.</p>
     </div>
 
-    <div class="contact-cards">
+    <div class="contact-right">
+      <div class="contact-cards">
       <a class="contact-card" href="mailto:mailtous@inficodesolutions.com">
         <span class="contact-icon">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -31,6 +32,11 @@ class IcContactBand extends HTMLElement {
           <strong>+91 96740 51222</strong>
         </span>
       </a>
+      </div>
+
+      <div class="contact-cta">
+        <a class="pill pill-mint pill-lg" href="mailto:mailtous@inficodesolutions.com">Start a project</a>
+      </div>
     </div>
   </div>
 </section>

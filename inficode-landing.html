@@ -988,6 +988,10 @@
       gap: 12px;
     }
 
+    .contact-cta {
+      margin-top: 22px;
+    }
+
     .contact-card {
       display: flex;
       align-items: center;
@@ -1159,15 +1163,38 @@
       padding: 48px;
       border-radius: var(--r-card);
       overflow: hidden;
-      background:
-        linear-gradient(90deg, rgba(10, 24, 38, 0.9) 0%, rgba(10, 24, 38, 0.55) 55%, rgba(10, 24, 38, 0.2) 100%),
-        url("team-banner.webp") center / cover no-repeat,
-        #0F1E2E;
+      background: var(--night-deep);
       color: #EEF4F6;
     }
 
+    .photo-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 0 auto;
+      z-index: 0;
+      width: 60%;
+      background: url("team-banner.webp") left center / cover no-repeat;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 14%);
+    }
+
+    .photo-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(90deg,
+        rgba(10, 24, 38, 0.98) 0%,
+        rgba(10, 24, 38, 0.86) 35%,
+        rgba(10, 24, 38, 0.36) 55%,
+        rgba(10, 24, 38, 0) 75%);
+      pointer-events: none;
+    }
+
     .photo-card-content {
-      max-width: 620px;
+      position: relative;
+      z-index: 2;
+      max-width: 560px;
     }
 
     .photo-card h2 {
@@ -1188,7 +1215,7 @@
 
     .process {
       background: var(--page);
-      padding-top: 0;
+      padding-top: 48px;
     }
 
     .steps-grid {
@@ -1367,7 +1394,7 @@
 
     .about-grid {
       display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
+      grid-template-columns: 1.05fr 0.95fr;
       gap: 56px;
       align-items: center;
     }
@@ -1582,6 +1609,24 @@
       .photo-card {
         min-height: 360px;
         padding: 32px;
+      }
+
+      .photo-card::before {
+        width: 100%;
+        background-position: 15% center;
+        -webkit-mask-image: none;
+        mask-image: none;
+      }
+
+      .photo-card::after {
+        background: linear-gradient(180deg,
+          rgba(10, 24, 38, 0.2) 0%,
+          rgba(10, 24, 38, 0.62) 40%,
+          rgba(10, 24, 38, 0.94) 100%);
+      }
+
+      .photo-card-content {
+        max-width: 100%;
       }
     }
 
