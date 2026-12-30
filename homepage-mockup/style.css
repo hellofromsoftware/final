@@ -1408,3 +1408,260 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-top: 26px;
+  font-size: 13px;
+  color: rgba(236, 238, 237, 0.52);
+}
+
+.footer-note {
+  color: rgba(236, 238, 237, 0.38);
+}
+
+/* ---------- Reveal on scroll ---------- */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1020px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .hero-copy {
+    order: -1;
+    max-width: 680px;
+  }
+
+  .hero-visual {
+    margin-top: 8px;
+  }
+
+  .scooter7-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .scooter7-visual {
+    order: 2;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 860px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .mobile-menu:not([hidden]) {
+    display: block;
+  }
+
+  .earn-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .send-card,
+  .download-card {
+    grid-template-columns: 1fr;
+    padding: 36px;
+  }
+
+  .send-visual {
+    height: 200px;
+    max-width: 380px;
+  }
+
+  .download-visual {
+    justify-content: flex-start;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-head.split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 620px) {
+  body {
+    font-size: 16px;
+  }
+
+  :root {
+    --gutter: 18px;
+    --r-card: 24px;
+    --r-card-sm: 20px;
+  }
+
+  .header-inner {
+    height: 64px;
+  }
+
+  .hide-sm {
+    display: none;
+  }
+
+  .brand-word {
+    font-size: 26px;
+  }
+
+  .hero {
+    padding: 40px 0 64px;
+  }
+
+  .tab-panel h1 {
+    font-size: 44px;
+  }
+
+  .tabs {
+    margin-bottom: 24px;
+  }
+
+  .tab {
+    margin-right: 14px;
+  }
+
+  .hero-cta .pill {
+    flex: 1 1 auto;
+  }
+
+  .hero-stats {
+    gap: 22px;
+    justify-content: space-between;
+  }
+
+  .hero-stats strong {
+    font-size: 22px;
+  }
+
+  .hero-stats span {
+    font-size: 12px;
+  }
+
+  .phone {
+    width: 258px;
+    height: 524px;
+  }
+
+  .chip-driver {
+    left: 0;
+    top: 54px;
+  }
+
+  .chip-price {
+    right: 0;
+    bottom: 112px;
+  }
+
+  .section {
+    padding: 72px 0;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 220px;
+  }
+
+  .scooter7 {
+    padding: 64px 0;
+  }
+
+  .superapp {
+    padding: 68px 0;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 16px;
+    margin-top: 36px;
+    padding-top: 30px;
+  }
+
+  .send {
+    padding-bottom: 72px;
+  }
+
+  .send-card,
+  .download-card {
+    padding: 28px 22px;
+  }
+
+  .parcel-a {
+    left: 10px;
+    width: 110px;
+    height: 110px;
+  }
+
+  .parcel-b {
+    right: 12px;
+  }
+
+  .send-pin {
+    right: 30px;
+  }
+
+  .qr-card {
+    width: 100%;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 18px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
