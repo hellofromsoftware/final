@@ -1,6 +1,6 @@
 # Inficode Solutions Website
 
-Static landing page for **Inficode Solutions** (`inficodesolutions.com`), with a modern, clean design. The page shell and styles are inline in a single HTML file, and each section is implemented as a lightweight vanilla Web Component (no build step).
+Static landing page for **Inficode Solutions** (`inficodesolutions.com`). The page shell and styles are inline in a single HTML file, and each section is implemented as a lightweight vanilla Web Component (no build step).
 
 ## Project structure
 
