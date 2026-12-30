@@ -21,7 +21,7 @@
       --green: #0E7C86;
       --green-hover: #0A626B;
       --green-action: #2ED3C6;
-      --green-band: #0E7C86;
+      --green-band: #0A626B;
       --ink: #182430;
       --ink-soft: #16324B;
       --muted: rgba(24, 36, 48, 0.64);
@@ -115,9 +115,17 @@
     }
 
     :focus-visible {
-      outline: 3px solid var(--green-action);
+      outline: 3px solid var(--green-hover);
       outline-offset: 3px;
-      border-radius: 6px;
+    }
+
+    .hero :focus-visible,
+    .solutions :focus-visible,
+    .contact-band :focus-visible,
+    .photo-card :focus-visible,
+    .values-band :focus-visible,
+    .site-footer :focus-visible {
+      outline-color: var(--mint);
     }
 
     .skip-link {
@@ -429,8 +437,8 @@
     }
 
     .eyebrow-soft {
-      background: rgba(255, 255, 255, 0.14);
-      color: #F2FBF9;
+      background: rgba(255, 255, 255, 0.10);
+      color: #FFFFFF;
     }
 
     .hero h1 {
@@ -898,7 +906,7 @@
 
     .contact-band {
       background: var(--green-band);
-      color: #F2FBF9;
+      color: #FFFFFF;
       padding: 88px 0;
     }
 
@@ -919,7 +927,7 @@
       margin-top: 16px;
       max-width: 460px;
       font-size: 18px;
-      color: rgba(242, 251, 249, 0.82);
+      color: #E6F4F2;
     }
 
     .contact-cards {
@@ -933,13 +941,13 @@
       gap: 16px;
       padding: 20px 22px;
       border-radius: var(--r-card-sm);
-      background: rgba(255, 255, 255, 0.12);
+      background: #0B4E55;
       border: 1px solid rgba(255, 255, 255, 0.16);
       transition: background-color 0.2s ease, transform 0.15s ease;
     }
 
     .contact-card:hover {
-      background: rgba(255, 255, 255, 0.2);
+      background: #0E5A62;
       transform: translateY(-2px);
     }
 
@@ -950,7 +958,7 @@
       height: 46px;
       border-radius: 14px;
       background: var(--mint-soft);
-      color: var(--green-band);
+      color: var(--green-hover);
       flex-shrink: 0;
     }
 
@@ -960,7 +968,7 @@
       font-weight: 600;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: rgba(242, 251, 249, 0.66);
+      color: #D7F0EE;
     }
 
     .contact-card strong {
@@ -968,6 +976,7 @@
       font-size: 18px;
       font-weight: 650;
       letter-spacing: -0.01em;
+      color: #FFFFFF;
       word-break: break-word;
     }
 
