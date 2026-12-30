@@ -18,11 +18,13 @@ class IcHero extends HTMLElement {
         <a class="pill pill-dark-soft pill-lg" href="#connect">Get in touch</a>
       </div>
 
+      <!--
       <div class="hero-stats">
         <div><strong>06</strong><span>Core services</span></div>
         <div><strong>09</strong><span>Industries served</span></div>
         <div><strong>04</strong><span>Step delivery process</span></div>
       </div>
+      -->
     </div>
 
     <div class="hero-visual" aria-hidden="true">

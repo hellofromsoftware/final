@@ -18,7 +18,7 @@ class IcHeader extends HTMLElement {
     </nav>
 
     <div class="header-actions">
-      <a class="pill pill-ghost" href="#connect">Contact</a>
+      <!-- <a class="pill pill-ghost" href="#connect">Contact</a> -->
       <a class="pill pill-slate" href="#connect">Get in touch</a>
 
       <details class="mobile-nav">
