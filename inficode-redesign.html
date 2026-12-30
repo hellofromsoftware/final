@@ -1408,3 +1408,473 @@
       font-size: 15px;
       color: rgba(236, 238, 237, 0.56);
     }
+
+    .footer-links {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr 1fr;
+      gap: 28px;
+    }
+
+    .footer-links a[href^="mailto"] {
+      font-size: 13px;
+    }
+
+    .footer-links h4 {
+      margin: 0 0 16px;
+      font-size: 14px;
+      font-weight: 650;
+      color: #eceeed;
+    }
+
+    .footer-links a,
+    .footer-links span {
+      display: block;
+      margin-bottom: 11px;
+      font-size: 14px;
+      font-weight: 550;
+      color: rgba(236, 238, 237, 0.56);
+      transition: color 0.2s ease;
+      word-break: break-word;
+    }
+
+    .footer-links a:hover {
+      color: var(--mint);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-top: 26px;
+      font-size: 13px;
+      color: rgba(236, 238, 237, 0.52);
+    }
+
+    .footer-bottom span strong {
+      color: var(--mint);
+      font-weight: 650;
+    }
+
+    /* ---------- Responsive ---------- */
+
+    @media (max-width: 1020px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 52px;
+      }
+
+      .hero-visual {
+        order: 2;
+      }
+
+      .who-grid,
+      .why-grid,
+      .about-grid,
+      .contact-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .why-intro {
+        position: static;
+      }
+
+      .services-grid,
+      .industries-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps-grid,
+      .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .primary-nav {
+        display: none;
+      }
+
+      .mobile-nav {
+        display: block;
+      }
+
+      /* On phones the menu holds the contact link, so keep the header compact */
+      .header-actions > a.pill {
+        display: none;
+      }
+
+      .solutions-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .photo-card {
+        min-height: 360px;
+        padding: 32px;
+      }
+    }
+
+    @media (max-width: 620px) {
+      :root {
+        --gutter: 18px;
+        --r-card: 24px;
+        --r-card-sm: 20px;
+      }
+
+      body {
+        font-size: 16px;
+      }
+
+      .header-inner {
+        height: 64px;
+      }
+
+      .brand-word {
+        font-size: 20px;
+      }
+
+      .hero {
+        padding: 52px 0 64px;
+      }
+
+      .hero h1 {
+        font-size: 44px;
+      }
+
+      .hero-cta .pill {
+        flex: 1 1 auto;
+      }
+
+      .hero-stats {
+        gap: 22px;
+        justify-content: space-between;
+      }
+
+      .hero-stats strong {
+        font-size: 22px;
+      }
+
+      .hero-stats span {
+        font-size: 12px;
+      }
+
+      .dashboard {
+        transform: none;
+      }
+
+      .chip-deploy {
+        top: 20px;
+        left: -4px;
+      }
+
+      .chip-uptime {
+        bottom: 20px;
+        right: -4px;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .who {
+        padding-top: 64px;
+      }
+
+      .who-copy {
+        font-size: 17px;
+      }
+
+      .services-grid,
+      .industries-grid,
+      .steps-grid,
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        min-height: 230px;
+      }
+
+      .step-card {
+        min-height: 250px;
+      }
+
+      .value-card {
+        min-height: 200px;
+      }
+
+      .solutions {
+        padding: 64px 0;
+      }
+
+      .solution-card {
+        flex-direction: column;
+        gap: 14px;
+        padding: 24px;
+      }
+
+      .contact-band {
+        padding: 64px 0;
+      }
+
+      .photo-cta {
+        padding-bottom: 72px;
+      }
+
+      .photo-card {
+        min-height: 320px;
+        padding: 24px;
+      }
+
+      .values-band {
+        padding: 64px 0;
+      }
+
+      .footer-links {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 18px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Inficode Solutions home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-word">Inficode <span>Solutions</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#industries">Industries</a>
+        <a href="#process">Process</a>
+        <a href="#about">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="pill pill-ghost" href="#connect">Contact</a>
+        <a class="pill pill-slate" href="#connect">Get in touch</a>
+
+        <details class="mobile-nav">
+          <summary aria-label="Open menu">
+            <span class="burger" aria-hidden="true"><span></span><span></span></span>
+          </summary>
+          <nav class="mobile-menu" aria-label="Mobile">
+            <a href="#services">Services</a>
+            <a href="#solutions">Solutions</a>
+            <a href="#industries">Industries</a>
+            <a href="#process">Process</a>
+            <a href="#about">About Us</a>
+            <a href="#connect">Get in touch</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow glow-a" aria-hidden="true"></div>
+      <div class="hero-glow glow-b" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow eyebrow-mint">Software services company</span>
+          <h1>Build Better <em>Software</em></h1>
+          <p class="lead">Helping businesses innovate through custom technology. Transforming ideas into
+            high-performance digital products.</p>
+
+          <div class="hero-cta">
+            <a class="pill pill-green pill-lg" href="#services">Our Services</a>
+            <a class="pill pill-dark-soft pill-lg" href="#connect">Get in touch</a>
+          </div>
+
+          <div class="hero-stats">
+            <div><strong>06</strong><span>Core services</span></div>
+            <div><strong>09</strong><span>Industries served</span></div>
+            <div><strong>04</strong><span>Step delivery process</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="dashboard">
+            <div class="dash-window">
+              <div class="dash-bar">
+                <span class="dash-dot"></span>
+                <span class="dash-dot"></span>
+                <span class="dash-dot"></span>
+                <span class="dash-url">inficodesolutions.com/dashboard</span>
+              </div>
+              <div class="dash-body">
+                <div class="dash-head">
+                  <span class="dash-title">Platform overview</span>
+                  <span class="dash-pill">● All systems operational</span>
+                </div>
+
+                <div class="dash-metrics">
+                  <div class="metric"><strong>99.9%</strong><span>Uptime</span></div>
+                  <div class="metric"><strong>42ms</strong><span>Response</span></div>
+                  <div class="metric"><strong>12</strong><span>Deployments</span></div>
+                </div>
+
+                <div class="chart">
+                  <svg viewBox="0 0 420 96" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#5cffa4" stop-opacity=".35"/>
+                        <stop offset="1" stop-color="#5cffa4" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M0 78 C40 70 60 74 90 58 C120 42 140 56 175 46 C210 36 230 48 265 32 C300 16 330 30 360 20 C385 12 405 16 420 10 L420 96 L0 96 Z" fill="url(#area)"/>
+                    <path d="M0 78 C40 70 60 74 90 58 C120 42 140 56 175 46 C210 36 230 48 265 32 C300 16 330 30 360 20 C385 12 405 16 420 10" fill="none" stroke="#5cffa4" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="360" cy="20" r="4" fill="#5cffa4"/>
+                  </svg>
+                </div>
+
+                <div class="code">
+                  <div><span class="c">// deploy production</span></div>
+                  <div><span class="k">const</span> app = <span class="k">await</span> deploy(<span class="s">"inficode"</span>);</div>
+                  <div><span class="k">if</span> (app.healthy) <span class="s">✓ live</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-chip chip-deploy">
+            <span class="chip-icon">
+              <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Deployment successful</strong><small>Production · just now</small></span>
+          </div>
+
+          <div class="float-chip chip-uptime">
+            <span><strong>24 / 7 support</strong><small>Monitoring &amp; optimisation</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE -->
+    <section class="who">
+      <div class="container who-grid">
+        <div>
+          <span class="eyebrow" style="background: rgba(43,134,89,.12); color: var(--green);">Who we are</span>
+          <h2>Technology that solves real problems.</h2>
+        </div>
+        <p class="who-copy">
+          We are a software services company dedicated to helping businesses turn ideas into powerful,
+          reliable, and scalable digital solutions. Our team combines technology expertise, creative thinking,
+          and a deep understanding of business needs to deliver solutions that make a real impact. From custom
+          software development and web and mobile applications to cloud solutions, system integration, and
+          ongoing technology support, we work closely with our clients at every stage of their digital journey.
+          We believe great technology is more than just code — it should solve real problems, improve efficiency,
+          create better experiences, and help businesses grow. With a commitment to quality, innovation,
+          transparency, and long-term partnerships, we strive to be a <strong>trusted technology partner</strong>
+          for businesses of all sizes.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our Services</h2>
+          <p class="muted">From ideation to execution, we partner with you to create exceptional software that
+            aligns with your business goals. Experience bespoke development where every feature is designed to
+            enhance your operations.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon tone-green">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M11 9 5 16l6 7M21 9l6 7-6 7M18 7l-4 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">01</span>
+            </div>
+            <h3>Custom Software Development</h3>
+            <p>Process of designing, building, deploying, and maintaining software tailored specifically to a
+              particular business or user’s unique needs.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon tone-mint">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 6a10 10 0 1 0 10 10M16 16l7-7M23 9h4V5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="2.2" fill="currentColor"/></svg>
+              </div>
+              <span class="service-num">02</span>
+            </div>
+            <h3>AI Automation &amp; Machine Learning</h3>
+            <p>AI automation uses artificial intelligence to perform tasks automatically with minimal human
+              involvement. Machine learning lets systems learn patterns from data and improve over time without
+              being explicitly programmed.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon tone-blue">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect x="10" y="4" width="12" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M14 8h4M14 24h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </div>
+              <span class="service-num">03</span>
+            </div>
+            <h3>Web &amp; Mobile Apps</h3>
+            <p>App ideas or product strategy, UI/UX design, tech stack recommendations, cross-platform vs native
+              apps, backend architecture, app marketing or monetization, debugging or code review.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon tone-slate">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M9 20a5 5 0 0 1 .6-9.9A7 7 0 0 1 23 11a4.5 4.5 0 0 1 .5 9H9Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 24v3M19 24v3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </div>
+              <span class="service-num">04</span>
+            </div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>Cloud &amp; DevOps is a powerful combination of practices, tools, and culture that helps teams
+              build, deploy, and scale applications efficiently in the cloud.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon tone-orange">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="9" cy="9" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="23" cy="23" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 10.5c7 0 5 11.5 9 12.5M20 21.5l3 1.5-1 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="service-num">05</span>
+            </div>
+            <h3>System Integration / ERP / CRM</h3>
+            <p>Connects different software systems so they work together. Manages core business operations in one
