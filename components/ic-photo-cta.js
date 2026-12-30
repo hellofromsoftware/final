@@ -5,6 +5,8 @@ class IcPhotoCta extends HTMLElement {
 <section class="section photo-cta">
   <div class="container">
     <div class="photo-card">
+      <img class="photo-card-img" src="team-banner.webp" alt="" width="1920" height="1038"
+        loading="lazy" decoding="async">
       <div class="photo-card-content">
         <span class="eyebrow eyebrow-mint">Your vision, our craft</span>
         <h2 style="margin-top: 18px;">Transform Your Ideas Into Digital Solutions</h2>

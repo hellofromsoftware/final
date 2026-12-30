@@ -1155,13 +1155,14 @@
       color: var(--white);
     }
 
-    .photo-card::before {
-      content: "";
+    .photo-card-img {
       position: absolute;
       inset: 0 0 0 auto;
       z-index: 0;
       width: 60%;
-      background: url("team-banner.webp") left center / cover no-repeat;
+      height: 100%;
+      object-fit: cover;
+      object-position: left center;
       -webkit-mask-image: linear-gradient(90deg, transparent 0%, var(--black) 14%);
       mask-image: linear-gradient(90deg, transparent 0%, var(--black) 14%);
     }
@@ -1603,9 +1604,9 @@
         padding: 32px;
       }
 
-      .photo-card::before {
+      .photo-card-img {
         width: 100%;
-        background-position: 15% center;
+        object-position: 15% center;
         -webkit-mask-image: none;
         mask-image: none;
       }
