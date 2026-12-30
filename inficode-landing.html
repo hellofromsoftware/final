@@ -14,7 +14,7 @@
     rel="stylesheet">
   <style>
     /* ============================================================
-       Inficode Solutions — Modern-style single-file page
+       Inficode Solutions — Material-style single-file page
        ============================================================ */
 
     :root {
@@ -1661,657 +1661,69 @@
         transition-duration: 0.001ms !important;
       }
     }
-  </style>
+  
+    /* Custom element layout */
+    ic-header {
+      display: block;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    ic-hero,
+    ic-who-we-are,
+    ic-services,
+    ic-solutions,
+    ic-contact-band,
+    ic-industries,
+    ic-why-choose-us,
+    ic-photo-cta,
+    ic-process,
+    ic-values-band,
+    ic-core-values,
+    ic-about,
+    ic-footer {
+      display: block;
+    }
+</style>
 </head>
 
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- HEADER -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#" aria-label="Inficode Solutions home">
-        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-        <span class="brand-word">Inficode <span>Solutions</span></span>
-      </a>
-
-      <nav class="primary-nav" aria-label="Primary">
-        <a href="#services">Services</a>
-        <a href="#solutions">Solutions</a>
-        <a href="#industries">Industries</a>
-        <a href="#process">Process</a>
-        <a href="#about">About Us</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="pill pill-ghost" href="#connect">Contact</a>
-        <a class="pill pill-slate" href="#connect">Get in touch</a>
-
-        <details class="mobile-nav">
-          <summary aria-label="Open menu">
-            <span class="burger" aria-hidden="true"><span></span><span></span></span>
-          </summary>
-          <nav class="mobile-menu" aria-label="Mobile">
-            <a href="#services">Services</a>
-            <a href="#solutions">Solutions</a>
-            <a href="#industries">Industries</a>
-            <a href="#process">Process</a>
-            <a href="#about">About Us</a>
-            <a href="#connect">Get in touch</a>
-          </nav>
-        </details>
-      </div>
-    </div>
-  </header>
+  <ic-header></ic-header>
 
   <main id="main">
-
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-glow glow-a" aria-hidden="true"></div>
-      <div class="hero-glow glow-b" aria-hidden="true"></div>
-
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow eyebrow-mint">Software services company</span>
-          <h1>Build Better <em>Software</em></h1>
-          <p class="lead">Helping businesses innovate through custom technology. Transforming ideas into
-            high-performance digital products.</p>
-
-          <div class="hero-cta">
-            <a class="pill pill-green pill-lg" href="#services">Our Services</a>
-            <a class="pill pill-dark-soft pill-lg" href="#connect">Get in touch</a>
-          </div>
-
-          <div class="hero-stats">
-            <div><strong>06</strong><span>Core services</span></div>
-            <div><strong>09</strong><span>Industries served</span></div>
-            <div><strong>04</strong><span>Step delivery process</span></div>
-          </div>
-        </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="dashboard">
-            <div class="dash-window">
-              <div class="dash-bar">
-                <span class="dash-dot"></span>
-                <span class="dash-dot"></span>
-                <span class="dash-dot"></span>
-                <span class="dash-url">inficodesolutions.com/dashboard</span>
-              </div>
-              <div class="dash-body">
-                <div class="dash-head">
-                  <span class="dash-title">Platform overview</span>
-                  <span class="dash-pill">● All systems operational</span>
-                </div>
-
-                <div class="dash-metrics">
-                  <div class="metric"><strong>99.9%</strong><span>Uptime</span></div>
-                  <div class="metric"><strong>42ms</strong><span>Response</span></div>
-                  <div class="metric"><strong>12</strong><span>Deployments</span></div>
-                </div>
-
-                <div class="chart">
-                  <svg viewBox="0 0 420 96" preserveAspectRatio="none">
-                    <defs>
-                      <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0" stop-color="#5cffa4" stop-opacity=".35"/>
-                        <stop offset="1" stop-color="#5cffa4" stop-opacity="0"/>
-                      </linearGradient>
-                    </defs>
-                    <path d="M0 78 C40 70 60 74 90 58 C120 42 140 56 175 46 C210 36 230 48 265 32 C300 16 330 30 360 20 C385 12 405 16 420 10 L420 96 L0 96 Z" fill="url(#area)"/>
-                    <path d="M0 78 C40 70 60 74 90 58 C120 42 140 56 175 46 C210 36 230 48 265 32 C300 16 330 30 360 20 C385 12 405 16 420 10" fill="none" stroke="#5cffa4" stroke-width="2.5" stroke-linecap="round"/>
-                    <circle cx="360" cy="20" r="4" fill="#5cffa4"/>
-                  </svg>
-                </div>
-
-                <div class="code">
-                  <div><span class="c">// deploy production</span></div>
-                  <div><span class="k">const</span> app = <span class="k">await</span> deploy(<span class="s">"inficode"</span>);</div>
-                  <div><span class="k">if</span> (app.healthy) <span class="s">✓ live</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="float-chip chip-deploy">
-            <span class="chip-icon">
-              <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <span><strong>Deployment successful</strong><small>Production · just now</small></span>
-          </div>
-
-          <div class="float-chip chip-uptime">
-            <span><strong>24 / 7 support</strong><small>Monitoring &amp; optimisation</small></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHO WE ARE -->
-    <section class="who">
-      <div class="container who-grid">
-        <div>
-          <span class="eyebrow" style="background: rgba(43,134,89,.12); color: var(--green);">Who we are</span>
-          <h2>Technology that solves real problems.</h2>
-        </div>
-        <p class="who-copy">
-          We are a software services company dedicated to helping businesses turn ideas into powerful,
-          reliable, and scalable digital solutions. Our team combines technology expertise, creative thinking,
-          and a deep understanding of business needs to deliver solutions that make a real impact. From custom
-          software development and web and mobile applications to cloud solutions, system integration, and
-          ongoing technology support, we work closely with our clients at every stage of their digital journey.
-          We believe great technology is more than just code — it should solve real problems, improve efficiency,
-          create better experiences, and help businesses grow. With a commitment to quality, innovation,
-          transparency, and long-term partnerships, we strive to be a <strong>trusted technology partner</strong>
-          for businesses of all sizes.
-        </p>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section services" id="services">
-      <div class="container">
-        <div class="section-head">
-          <h2>Our Services</h2>
-          <p class="muted">From ideation to execution, we partner with you to create exceptional software that
-            aligns with your business goals. Experience bespoke development where every feature is designed to
-            enhance your operations.</p>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-top">
-              <div class="service-icon tone-green">
-                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M11 9 5 16l6 7M21 9l6 7-6 7M18 7l-4 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <span class="service-num">01</span>
-            </div>
-            <h3>Custom Software Development</h3>
-            <p>Process of designing, building, deploying, and maintaining software tailored specifically to a
-              particular business or user’s unique needs.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-top">
-              <div class="service-icon tone-mint">
-                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 6a10 10 0 1 0 10 10M16 16l7-7M23 9h4V5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="2.2" fill="currentColor"/></svg>
-              </div>
-              <span class="service-num">02</span>
-            </div>
-            <h3>AI Automation &amp; Machine Learning</h3>
-            <p>AI automation uses artificial intelligence to perform tasks automatically with minimal human
-              involvement. Machine learning lets systems learn patterns from data and improve over time without
-              being explicitly programmed.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-top">
-              <div class="service-icon tone-blue">
-                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect x="10" y="4" width="12" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M14 8h4M14 24h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-              </div>
-              <span class="service-num">03</span>
-            </div>
-            <h3>Web &amp; Mobile Apps</h3>
-            <p>App ideas or product strategy, UI/UX design, tech stack recommendations, cross-platform vs native
-              apps, backend architecture, app marketing or monetization, debugging or code review.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-top">
-              <div class="service-icon tone-slate">
-                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M9 20a5 5 0 0 1 .6-9.9A7 7 0 0 1 23 11a4.5 4.5 0 0 1 .5 9H9Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 24v3M19 24v3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-              </div>
-              <span class="service-num">04</span>
-            </div>
-            <h3>Cloud &amp; DevOps</h3>
-            <p>Cloud &amp; DevOps is a powerful combination of practices, tools, and culture that helps teams
-              build, deploy, and scale applications efficiently in the cloud.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-top">
-              <div class="service-icon tone-orange">
-                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="9" cy="9" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="23" cy="23" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 10.5c7 0 5 11.5 9 12.5M20 21.5l3 1.5-1 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <span class="service-num">05</span>
-            </div>
-            <h3>System Integration / ERP / CRM</h3>
-            <p>Connects different software systems so they work together. Manages core business operations in one
-              platform. Manages customer interactions and sales.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-top">
-              <div class="service-icon tone-green">
-                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 5a11 11 0 1 0 11 11v-2h-11v2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 5v11l8-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-              </div>
-              <span class="service-num">06</span>
-            </div>
-            <h3>IT Consulting &amp; Support</h3>
-            <p>IT consultation &amp; support typically includes services that help businesses plan, manage,
-              secure, and troubleshoot their technology systems.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- KEY SOLUTIONS -->
-    <section class="solutions" id="solutions">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow eyebrow-mint">Our key solutions</span>
-          <h2 style="margin-top: 18px; color: var(--mint);">Built for what’s next</h2>
-          <p class="muted">Intelligent, data-driven and secure solutions designed to move your business forward.</p>
-        </div>
-
-        <div class="solutions-grid">
-          <article class="solution-card">
-            <div class="solution-icon">
-              <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 5v6M16 21v6M5 16h6M21 16h6M9 9l4 4M19 19l4 4M23 9l-4 4M13 19l-4 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
-            </div>
-            <div>
-              <h3>AI &amp; Automation</h3>
-              <p>Intelligent solutions to automate processes, improve efficiency, and reduce costs.</p>
-            </div>
-          </article>
-
-          <article class="solution-card">
-            <div class="solution-icon">
-              <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M6 25V16M12 25V11M18 25V18M24 25V7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6 25h21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-            </div>
-            <div>
-              <h3>Data Analytics</h3>
-              <p>Turn your data into actionable insights for smarter decision making.</p>
-            </div>
-          </article>
-
-          <article class="solution-card">
-            <div class="solution-icon">
-              <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect x="4" y="12" width="9" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="19" y="6" width="9" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="19" y="18" width="9" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M13 16h3v-6h3M16 16v6h3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <div>
-              <h3>System Integration</h3>
-              <p>Seamlessly integrate systems and applications to streamline your business operations.</p>
-            </div>
-          </article>
-
-          <article class="solution-card">
-            <div class="solution-icon">
-              <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 4 6 8v7c0 6 4.2 10 10 13 5.8-3 10-7 10-13V8L16 4Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M11.5 16l3 3 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <div>
-              <h3>Cyber Security</h3>
-              <p>Protect your business and data with industry-leading security solutions.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT CTA -->
-    <section class="contact-band" id="connect">
-      <div class="container contact-inner">
-        <div>
-          <span class="eyebrow eyebrow-soft">Let’s build together</span>
-          <h2 style="margin-top: 18px;">Ready to Start Your Project?</h2>
-          <p class="lead">Let’s build something amazing together. From modern websites to scalable software,
-            our team is ready to bring your ideas to life.</p>
-        </div>
-
-        <div class="contact-cards">
-          <a class="contact-card" href="mailto:mailtous@inficodesolutions.com">
-            <span class="contact-icon">
-              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <span>
-              <small>Email us</small>
-              <strong>mailtous@inficodesolutions.com</strong>
-            </span>
-          </a>
-
-          <a class="contact-card" href="tel:+919674051222">
-            <span class="contact-icon">
-              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.6 3.8 9 4.3c.5.1.9.5 1 1l.7 3.2c.1.5-.1 1-.5 1.3l-1.6 1.1a13 13 0 0 0 5.5 5.5l1.1-1.6c.3-.4.8-.6 1.3-.5l3.2.7c.5.1.9.5 1 1l.5 2.4c.1.7-.4 1.3-1.1 1.4-1.2.2-2.4.3-3.6.3C10.3 20.1 3.9 13.7 3.9 6.8c0-1.2.1-2.4.3-3.6.1-.7.7-1.2 1.4-1.1l1 .7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-            </span>
-            <span>
-              <small>Call us</small>
-              <strong>+91 96740 51222</strong>
-            </span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- INDUSTRIES -->
-    <section class="section industries" id="industries">
-      <div class="container">
-        <div class="section-head">
-          <h2>Industries We Serve</h2>
-          <p class="muted">At Inficode Solutions, we build software solutions around domain-specific regulations,
-            operational pain points, and your strategic goals. As a result, with our software development
-            services, you get a safe, flexible product that drives your performance and brings returns.</p>
-        </div>
-
-        <div class="industries-grid">
-          <article class="industry-card">
-            <h3>Fintech &amp; Financial Services</h3>
-            <p>High-quality software development services and solutions for digital banking, payments, lending,
-              wealth management, financial analytics, fraud prevention, and customer self-service platforms.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>Healthcare</h3>
-            <p>HIPAA- and GDPR-compliant systems for patient engagement, telehealth, healthcare operations,
-              medical data management, wellness platforms, and clinical workflows.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>Construction</h3>
-            <p>Custom software development solutions for project management, field operations, resource planning,
-              documentation, equipment tracking, and team cooperation.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>Transportation &amp; Logistics</h3>
-            <p>Advanced systems for shipment tracking, fleet management, route optimization, warehouse
-              operations, supply chain visibility, and logistics planning.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>Automotive</h3>
-            <p>Integration platforms for vehicle management, dealer operations, fleet services, customer portals,
-              mobility platforms, and after-sales support.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>Travel &amp; Hospitality</h3>
-            <p>Booking platforms, customer portals, loyalty programs, travel management systems, digital guest
-              experiences, and hospitality operations.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>EdTech</h3>
-            <p>Modern digital solutions for e-learning platforms, virtual classrooms, learning management
-              systems, assessment tools, student engagement, and education management.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>Insurance</h3>
-            <p>Secure software development services for policy management, claims processing, underwriting,
-              customer self-service, risk assessment, and insurance operations.</p>
-          </article>
-
-          <article class="industry-card">
-            <h3>Retail &amp; E-Commerce</h3>
-            <p>E-commerce platforms, customer portals, inventory management systems, omnichannel experiences,
-              order management, and digital commerce solutions.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHY CHOOSE US -->
-    <section class="section why">
-      <div class="container why-grid">
-        <div class="why-intro">
-          <span class="eyebrow" style="background: rgba(43,134,89,.12); color: var(--green);">Why choose us</span>
-          <h2>Built on trust, delivered with care.</h2>
-          <p>We combine modern engineering with a clear understanding of your business — so every release moves
-            you closer to your goals.</p>
-        </div>
-
-        <div class="why-list">
-          <article class="why-item">
-            <span class="why-num">01</span>
-            <div>
-              <h3>Business-Focused Solutions</h3>
-              <p>We understand your business goals and develop technology around your requirements.</p>
-            </div>
-          </article>
-
-          <article class="why-item">
-            <span class="why-num">02</span>
-            <div>
-              <h3>Modern Technology</h3>
-              <p>We use contemporary development approaches to create scalable and future-ready solutions.</p>
-            </div>
-          </article>
-
-          <article class="why-item">
-            <span class="why-num">03</span>
-            <div>
-              <h3>Quality &amp; Reliability</h3>
-              <p>Our focus is on delivering stable, secure, and user-friendly software.</p>
-            </div>
-          </article>
-
-          <article class="why-item">
-            <span class="why-num">04</span>
-            <div>
-              <h3>Flexible Solutions</h3>
-              <p>From startups to established businesses, our solutions can be tailored to different business
-                needs.</p>
-            </div>
-          </article>
-
-          <article class="why-item">
-            <span class="why-num">05</span>
-            <div>
-              <h3>Long-Term Support</h3>
-              <p>We provide ongoing technical assistance to help your digital solutions grow with your
-                business.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PHOTO CTA -->
-    <section class="section photo-cta" style="padding-top: 104px;">
-      <div class="container">
-        <div class="photo-card">
-          <div class="photo-card-content">
-            <span class="eyebrow eyebrow-mint">Your vision, our craft</span>
-            <h2 style="margin-top: 18px;">Transform Your Ideas Into Digital Solutions</h2>
-            <p>From the first workshop to launch and beyond, we build products that are made to last.</p>
-            <a class="pill pill-mint pill-lg" style="margin-top: 26px;" href="#connect">Start a project</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="section process" id="process">
-      <div class="container">
-        <div class="section-head">
-          <h2>How We Work</h2>
-          <p class="muted">Here is how we scale your brand.</p>
-        </div>
-
-        <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-num">01</span>
-            <h3>Discover</h3>
-            <span class="step-tag">Step 1</span>
-            <p>We immerse ourselves in your business, users, and goals to define what success looks like.</p>
-          </article>
-
-          <article class="step-card">
-            <span class="step-num">02</span>
-            <h3>Design</h3>
-            <span class="step-tag">Step 2</span>
-            <p>Rapid prototyping and design sprints turn ideas into clickable, testable experiences.</p>
-          </article>
-
-          <article class="step-card">
-            <span class="step-num">03</span>
-            <h3>Build</h3>
-            <span class="step-tag">Step 3</span>
-            <p>Cross-functional pods ship production-grade code in weekly iterations you can see.</p>
-          </article>
-
-          <article class="step-card">
-            <span class="step-num">04</span>
-            <h3>Scale</h3>
-            <span class="step-tag">Step 4</span>
-            <p>Ongoing optimization, monitoring, and growth engineering after launch.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- VALUES STRIP -->
-    <section class="values-band">
-      <div class="container">
-        <div class="values-lines">
-          <span>Innovative Technology</span>
-          <span>Reliable Solutions</span>
-          <span>Business Growth</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- CORE VALUES -->
-    <section class="section core-values">
-      <div class="container">
-        <div class="section-head">
-          <h2>Our Core Values</h2>
-        </div>
-
-        <div class="values-grid">
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Customer First</h3>
-            <p>We understand our clients’ goals and build solutions that create real business value.</p>
-          </article>
-
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Innovation</h3>
-            <p>We embrace new ideas, technologies, and better ways of solving problems.</p>
-          </article>
-
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Ownership</h3>
-            <p>We take responsibility for our work, commitments, and outcomes.</p>
-          </article>
-
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Continuous Learning</h3>
-            <p>We constantly improve our skills, processes, and knowledge to stay ahead.</p>
-          </article>
-
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Excellence</h3>
-            <p>We hold ourselves to high standards in technology, quality, and service.</p>
-          </article>
-
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Integrity</h3>
-            <p>We act with honesty, transparency, and accountability in everything we do.</p>
-          </article>
-
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Collaboration</h3>
-            <p>We believe the best solutions come from teamwork, communication, and mutual respect.</p>
-          </article>
-
-          <article class="value-card">
-            <span class="value-check"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Security &amp; Reliability</h3>
-            <p>We build dependable, scalable, and secure solutions our customers can trust.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-      <div class="container about-grid">
-        <div class="about-photo">
-          <img src="team-collaboration.jpg" alt="Inficode Solutions team collaborating around a table">
-          <span class="about-badge"><span class="dot"></span> Your technology partner</span>
-        </div>
-
-        <div>
-          <div class="about-block">
-            <span class="eyebrow" style="background: rgba(43,134,89,.12); color: var(--green);">About us</span>
-            <h2 style="margin-top: 18px; font-size: clamp(30px, 3.4vw, 40px);">Turning ideas into reality.</h2>
-            <p>At Inficode Solutions, we understand the impact of cutting-edge software in enhancing your business
-              operations. Our dedicated team of software experts is committed to delivering exceptional results,
-              working hand-in-hand with you to turn your ideas into reality. From the initial brainstorming
-              session to the final deployment, we emphasize quality and creativity, ensuring every aspect of your
-              software solution meets and exceeds your expectations. Whether you require a robust application, a
-              streamlined workflow, or a comprehensive software suite, we’re here to bring your vision to life.</p>
-          </div>
-
-          <div class="about-block">
-            <h3>Mission</h3>
-            <p>We are driven by the belief that technology should serve humanity. Our mission is to create
-              software solutions that not only address current challenges but also anticipate future needs,
-              making the world a better place through innovation.</p>
-          </div>
-
-          <div class="about-block">
-            <h3>Vision</h3>
-            <p>To become a global leader in software solutions, transforming how people live, work, and interact
-              with technology. We envision a future where our products touch millions of lives across the globe.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <ic-hero></ic-hero>
+    <ic-who-we-are></ic-who-we-are>
+    <ic-services></ic-services>
+    <ic-solutions></ic-solutions>
+    <ic-contact-band></ic-contact-band>
+    <ic-industries></ic-industries>
+    <ic-why-choose-us></ic-why-choose-us>
+    <ic-photo-cta></ic-photo-cta>
+    <ic-process></ic-process>
+    <ic-values-band></ic-values-band>
+    <ic-core-values></ic-core-values>
+    <ic-about></ic-about>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a class="brand brand-light" href="#" aria-label="Inficode Solutions home">
-            <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-            <span class="brand-word">Inficode <span>Solutions</span></span>
-          </a>
-          <p>Helping businesses innovate through custom technology. Transforming ideas into high-performance
-            digital products.</p>
-        </div>
+  <ic-footer></ic-footer>
 
-        <div class="footer-links">
-          <div>
-            <h4>Company</h4>
-            <a href="#services">Services</a>
-            <a href="#solutions">Solutions</a>
-            <a href="#industries">Industries</a>
-            <a href="#process">Process</a>
-            <a href="#about">About Us</a>
-          </div>
-
-          <div>
-            <h4>Contact</h4>
-            <a href="mailto:mailtous@inficodesolutions.com">mailtous@inficodesolutions.com</a>
-            <a href="tel:+919674051222">+91 96740 51222</a>
-            <a href="#connect">Start a project</a>
-          </div>
-
-          <div>
-            <h4>Support</h4>
-            <a href="#connect">Get in touch</a>
-            <a href="#process">How we work</a>
-            <a href="#about">Mission &amp; vision</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>© All rights reserved by <strong>Inficode Solutions</strong></span>
-      </div>
-    </div>
-  </footer>
+  <script src="components/ic-header.js" defer></script>
+  <script src="components/ic-hero.js" defer></script>
+  <script src="components/ic-who-we-are.js" defer></script>
+  <script src="components/ic-services.js" defer></script>
+  <script src="components/ic-solutions.js" defer></script>
+  <script src="components/ic-contact-band.js" defer></script>
+  <script src="components/ic-industries.js" defer></script>
+  <script src="components/ic-why-choose-us.js" defer></script>
+  <script src="components/ic-photo-cta.js" defer></script>
+  <script src="components/ic-process.js" defer></script>
+  <script src="components/ic-values-band.js" defer></script>
+  <script src="components/ic-core-values.js" defer></script>
+  <script src="components/ic-about.js" defer></script>
+  <script src="components/ic-footer.js" defer></script>
 </body>
 
 </html>
