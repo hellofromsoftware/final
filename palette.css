@@ -1,0 +1,72 @@
+/* Inficode Solutions — Material Teal color palette.
+   All site colors are defined here; edit these tokens to retheme the site. */
+
+:root {
+  /* Previous Ocean Depth palette (commented out)
+  --green: #0E7C86;
+  --green-hover: #0A626B;
+  --green-action: #2ED3C6;
+  --green-band: #0A626B;
+  --ink: #182430;
+  --ink-soft: #16324B;
+  --muted: rgba(24, 36, 48, 0.64);
+  --page: #F4F8F9;
+  --white: #FBFDFD;
+  --tonal: rgba(15, 30, 46, 0.07);
+  --tonal-hover: rgba(15, 30, 46, 0.12);
+  --border: rgba(15, 30, 46, 0.10);
+  --night: #0F1E2E;
+  --night-deep: #0A1826;
+  --mint: #7FE8C4;
+  --mint-soft: #D5F4EE;
+  --slate: #16324B;
+  --surface: #FFFFFF;
+  */
+
+  /* Material Palette — Teal / Teal, light mode
+     https://www.materialpalette.com/teal/teal */
+  --teal-50: #E0F2F1;
+  --teal-100: #B2DFDB;
+  --teal-200: #80CBC4;
+  --teal-300: #4DB6AC;
+  --teal-400: #26A69A;
+  --teal-500: #009688;
+  --teal-600: #00897B;
+  --teal-700: #00796B;
+  --teal-800: #00695C;
+  --teal-900: #004D40;
+  --teal-a100: #A7FFEB;
+  --teal-a200: #64FFDA;
+  --teal-a400: #1DE9B6;
+  --teal-a700: #00BFA5;
+
+  /* Text, backgrounds and dividers */
+  --on-primary: #FFFFFF;
+  --ink: #212121;
+  --ink-soft: #424242;
+  --muted: #757575;
+  --border: #BDBDBD;
+  --page: #FFFFFF;
+  --white: #FFFFFF;
+  --surface: #FFFFFF;
+  --black: #000000;
+
+  /* Semantic color tokens */
+  --green: var(--teal-500);
+  --green-hover: var(--teal-700);
+  --green-action: var(--teal-500);
+  --green-band: var(--teal-700);
+  --tonal: rgba(33, 33, 33, 0.07);
+  --tonal-hover: rgba(33, 33, 33, 0.12);
+  --night: var(--teal-800);
+  --night-deep: var(--teal-900);
+  --mint: var(--teal-100);
+  --mint-soft: var(--teal-50);
+  --slate: var(--teal-800);
+
+  /* Dark UI illustration surfaces */
+  --panel-high: #1F5C5A;
+  --panel-low: #082E2D;
+  --panel-surface: #0A3533;
+  --panel-code: #072B29;
+}
