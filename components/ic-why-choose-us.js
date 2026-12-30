@@ -5,7 +5,7 @@ class IcWhyChooseUs extends HTMLElement {
 <section class="section why">
   <div class="container why-grid">
     <div class="why-intro">
-      <span class="eyebrow" style="background: rgba(43,134,89,.12); color: var(--green);">Why choose us</span>
+      <span class="eyebrow" style="background: rgba(14,124,134,.12); color: var(--green);">Why choose us</span>
       <h2>Built on trust, delivered with care.</h2>
       <p>We combine modern engineering with a clear understanding of your business — so every release moves
         you closer to your goals.</p>

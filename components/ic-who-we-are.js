@@ -5,7 +5,7 @@ class IcWhoWeAre extends HTMLElement {
 <section class="who">
   <div class="container who-grid">
     <div>
-      <span class="eyebrow" style="background: rgba(43,134,89,.12); color: var(--green);">Who we are</span>
+      <span class="eyebrow" style="background: rgba(14,124,134,.12); color: var(--green);">Who we are</span>
       <h2>Technology that solves real problems.</h2>
     </div>
     <p class="who-copy">

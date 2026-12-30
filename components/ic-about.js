@@ -11,7 +11,7 @@ class IcAbout extends HTMLElement {
 
     <div>
       <div class="about-block">
-        <span class="eyebrow" style="background: rgba(43,134,89,.12); color: var(--green);">About us</span>
+        <span class="eyebrow" style="background: rgba(14,124,134,.12); color: var(--green);">About us</span>
         <h2 style="margin-top: 18px; font-size: clamp(30px, 3.4vw, 40px);">Turning ideas into reality.</h2>
         <p>At Inficode Solutions, we understand the impact of cutting-edge software in enhancing your business
           operations. Our dedicated team of software experts is committed to delivering exceptional results,
