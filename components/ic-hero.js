@@ -15,7 +15,7 @@ class IcHero extends HTMLElement {
 
       <div class="hero-cta">
         <a class="pill pill-green pill-lg" href="#services">Our Services</a>
-        <a class="pill pill-dark-soft pill-lg" href="#connect">Get in touch</a>
+        <a class="pill pill-dark-soft pill-lg" href="mailto:mailtous@inficodesolutions.com">Get in touch</a>
       </div>
 
       <!--

@@ -19,7 +19,7 @@ class IcHeader extends HTMLElement {
 
     <div class="header-actions">
       <!-- <a class="pill pill-ghost" href="#connect">Contact</a> -->
-      <a class="pill pill-slate" href="#connect">Get in touch</a>
+      <a class="pill pill-slate" href="mailto:mailtous@inficodesolutions.com">Get in touch</a>
 
       <details class="mobile-nav">
         <summary aria-label="Open menu" aria-controls="mobile-menu">
@@ -31,7 +31,7 @@ class IcHeader extends HTMLElement {
           <a href="#industries">Industries</a>
           <a href="#process">Process</a>
           <a href="#about">About Us</a>
-          <a href="#connect">Get in touch</a>
+          <a href="mailto:mailtous@inficodesolutions.com">Get in touch</a>
         </nav>
       </details>
     </div>

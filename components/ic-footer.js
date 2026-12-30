@@ -28,12 +28,12 @@ class IcFooter extends HTMLElement {
           <h3>Contact</h3>
           <a href="mailto:mailtous@inficodesolutions.com">mailtous@inficodesolutions.com</a>
           <a href="tel:+919674051222">+91 96740 51222</a>
-          <a href="#connect">Start a project</a>
+          <a href="mailto:mailtous@inficodesolutions.com">Start a project</a>
         </div>
 
         <div>
           <h3>Support</h3>
-          <a href="#connect">Get in touch</a>
+          <a href="mailto:mailtous@inficodesolutions.com">Get in touch</a>
           <a href="#process">How we work</a>
           <a href="#about">Mission &amp; vision</a>
         </div>
